@@ -1,7 +1,6 @@
 <?php
 
 use App\Http\Controllers\Api\V1\Admin\AnnouncementApiController;
-use App\Http\Controllers\Api\V1\Admin\EmpTodoApiController;
 use App\Http\Controllers\Api\V1\Admin\ApplyLeaveApiController;
 use App\Http\Controllers\Api\V1\Admin\AssetApiController;
 use App\Http\Controllers\Api\V1\Admin\AssetCategoriesApiController;
@@ -24,6 +23,7 @@ use App\Http\Controllers\Api\V1\Admin\EmployeeLevelApiController;
 use App\Http\Controllers\Api\V1\Admin\EmployeeNumberApiContoller;
 use App\Http\Controllers\Api\V1\Admin\EmployeeProofApiController;
 use App\Http\Controllers\Api\V1\Admin\EmployeeSkillsApiController;
+use App\Http\Controllers\Api\V1\Admin\EmpTodoApiController;
 use App\Http\Controllers\Api\V1\Admin\ExcelApiController;
 use App\Http\Controllers\Api\V1\Admin\FileUploadApiController;
 use App\Http\Controllers\Api\V1\Admin\FinancialYearApiController;
@@ -727,7 +727,7 @@ Route::group(['as' => 'api.', 'middleware' => ['auth:api']], function () {
 
     // Lead Meetings end
 
-    //EmployeeTODO 
+    //EmployeeTODO
     Route::post('/fetch_employee_todo', [EmpTodoApiController::class, 'fetchEmployeeTodo']);
     Route::post('/edit_todo_task', [EmpTodoApiController::class, 'EditToDoTask']);
     Route::post('/update_todo_favourite', [EmpTodoApiController::class, 'updateToDoFavourite']);

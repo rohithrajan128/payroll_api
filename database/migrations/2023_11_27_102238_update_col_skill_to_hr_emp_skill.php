@@ -17,9 +17,9 @@ class UpdateColSkillToHrEmpSkill extends Migration
             // $table->string('proficiency')->comment('proficiency')->after('skill_name')->nullable();
             // $table->string('last_worked_on')->comment('last_used')->after('proficiency')->nullable();
             // $table->dropForeign('hr_emp_skill_emp_id_foreign');
-            $table->dropColumn('skill_header_id');
-            $table->dropColumn('short_name');
-            $table->dropColumn('comments');
+            // $table->dropColumn('skill_header_id');
+            // $table->dropColumn('short_name');
+            // $table->dropColumn('comments');
             // $table->dropColumn('postcode');
 
 

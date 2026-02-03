@@ -15,7 +15,7 @@ class DropColLeadDocTable extends Migration
     {
         Schema::table('lead_documents', function (Blueprint $table) {
         //    $table->dropForeign('lead_documents_followup_id_foreign');
-            $table->dropColumn('followup_id');
+           // $table->dropColumn('followup_id');
         });
     }
 
