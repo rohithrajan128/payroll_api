@@ -1,0 +1,32 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+class AddNoOfLeavesInApplyLeave extends Migration
+{
+    /**
+     * Run the migrations.
+     *
+     * @return void
+     */
+    public function up()
+    {
+        Schema::table('apply_leave', function (Blueprint $table) {
+            $table->integer('no_of_leaves')->after('leave_type')->default(0)->comment('No of leaves taken')->nullable();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     *
+     * @return void
+     */
+    public function down()
+    {
+        Schema::table('apply_leave', function (Blueprint $table) {
+            //
+        });
+    }
+}
