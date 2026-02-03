@@ -387,7 +387,6 @@ Route::group(['as' => 'api.', 'middleware' => ['auth:api']], function () {
     Route::post('/delete_emp_bank_details/{id}', [EmployeeBankApiController::class, 'deleteBankDetails']);
     Route::get('/fetch_bank_details', [EmployeeBankApiController::class, 'fetchBankDetails']);
     Route::get('/fetch_bank_details_by_id', [EmployeeBankApiController::class, 'fetchEmpBankDetailsById']);
-
     //AssetDetailsApicontroller
     Route::post('/createAssetdetails', [AssetDetailsApicontroller::class, 'createAssetdetails']);
     Route::get('/getAssetdetails', [AssetDetailsApicontroller::class, 'getAssetdetails']);
